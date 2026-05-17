@@ -1,0 +1,16 @@
+# Environnement
+.venv/
+__pycache__/
+*.pyc
+
+# Données — reconstruites via data_loader.py
+data/
+
+# Secrets — JAMAIS commités
+.env
+
+# Notebooks — checkpoints Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
